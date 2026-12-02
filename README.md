@@ -30,7 +30,7 @@ This site brings together my projects, experience, education and skills in one p
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **Teaching Evaluation Dashboard** *(featured)* | A Tableau dashboard rebuilt as an interactive Streamlit app: department heatmap, an adjustable threshold that flags instructors needing teaching support, subject-level material scores and semester trends | Python, Pandas, Plotly, Streamlit, Tableau | [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) · [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization) |
+| **Teaching Evaluation Dashboard** | A Tableau dashboard rebuilt as an interactive Streamlit app: department heatmap, an adjustable threshold that flags instructors needing teaching support, subject-level material scores and semester trends | Python, Pandas, Plotly, Streamlit, Tableau | [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) · [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization) |
 | **FixifAi Classifier** | Classifies air-handling-unit sensor data as fault-free, damper stuck or sensor bias; compares four models with time-block cross-validation | Python, scikit-learn, Pandas, NumPy, Plotly, Matplotlib, Streamlit | [Demo](https://fixifai-classifier.streamlit.app) · [Code](https://github.com/SELENA1405/fixifai-classifier) |
 | **Student Screen Time & Academic Performance** | Tests whether screen time is linked to CGPA among 129 students using correlation, ANOVA, t-tests and regression | Python, Pandas, NumPy, Streamlit | [Demo](https://screen-time-vs-academic-performance.streamlit.app/) · [Code](https://github.com/SELENA1405/screen_time_app) |
 
