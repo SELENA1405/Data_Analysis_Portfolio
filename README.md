@@ -10,7 +10,7 @@ Personal portfolio for **Data Analyst, Data Scientist and Machine Learning** rol
 
 ## About
 
-I'm a Computer & Data Science student at Global Academy @ Siam University (Bangkok), with a double degree in Information Technology (Artificial Intelligence) at La Trobe University. I analyze data with Python, SQL and statistics and turn it into clear, actionable insight.
+I'm a Computer & Data Science student at Global Academy @ Siam University (Bangkok), with a double degree, the Bachelor of Information Technology in Artificial Intelligence, at La Trobe University. I analyze data with Python, SQL and statistics and turn it into clear, actionable insight.
 
 This site brings together my projects, experience, education and skills in one place.
 
@@ -21,7 +21,7 @@ This site brings together my projects, experience, education and skills in one p
 | **About** | Short intro, key facts (CGPA, languages, interests) and quick stats |
 | **Experience** | Social Media Intern at Marketing Bear (competitor and engagement analysis), and Student Helper (Volunteer) with GA Crew |
 | **Projects** | Data science and machine learning projects with live demos and code |
-| **Education** | B.Sc. Computer & Data Science, and BIT Artificial Intelligence double degree |
+| **Education** | B.Sc. Computer & Data Science, and Bachelor of Information Technology in Artificial Intelligence (double degree) |
 | **Skills** | Data analysis, statistics & ML, programming, visualization, analytical skills |
 | **Achievements** | Academic awards and certificates |
 | **Contact** | Email, LinkedIn and GitHub |
