@@ -664,34 +664,9 @@ section:nth-child(even) {
 
 .project-card--featured {
   grid-column: 1 / -1;
-  position: relative;
-  overflow: visible;          /* let the preview's shadow show */
-  justify-content: center;    /* script.js sets min-height so hovering never resizes the card */
-}
-
-/* at rest the text fills the card; on hover it slides left to make room for the preview */
-.project-card--featured .project-body,
-.project-card--featured .project-footer {
-  max-width: 100%;
-  transition: max-width 0.45s var(--ease-out);
-}
-
-.project-card--featured:hover .project-body,
-.project-card--featured:hover .project-footer,
-.project-card--featured:focus-within .project-body,
-.project-card--featured:focus-within .project-footer,
-.project-card--featured.measure-preview .project-body,
-.project-card--featured.measure-preview .project-footer {
-  max-width: 54%;
-}
-
-.project-card--featured.measure-preview .project-body,
-.project-card--featured.measure-preview .project-footer {
-  transition: none;
 }
 
 .project-card--featured .project-body {
-  flex: none;                 /* keep text and links together, centred as one group */
   padding: 1.75rem 2rem 1rem;
 }
 
@@ -704,50 +679,11 @@ section:nth-child(even) {
 
 .project-card--featured .project-body p {
   font-size: var(--fs-sm);
+  max-width: 75ch;
 }
 
 .project-card--featured .project-footer {
   padding: 0 2rem 1.5rem;
-}
-
-/* the real product: hidden until the card is hovered (or focused) */
-.project-shot {
-  position: absolute;
-  top: 50%;
-  right: 1.75rem;
-  width: 42%;
-  display: block;
-  overflow: hidden;
-  border-radius: var(--radius-md);
-  border: 0.5px solid var(--border);
-  background: var(--navy-soft);
-  box-shadow: var(--shadow-lg);
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(-46%) scale(0.88) rotate(-2deg);
-  transform-origin: 80% 60%;
-  transition:
-    opacity 0.25s ease,
-    transform 0.45s var(--ease-out),
-    visibility 0s linear 0.45s;
-  z-index: 2;
-}
-
-.project-shot img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.project-card--featured:hover .project-shot,
-.project-card--featured:focus-within .project-shot {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(-50%) scale(1) rotate(0deg);
-  transition:
-    opacity 0.3s ease 0.12s,
-    transform 0.5s var(--ease-out) 0.12s,
-    visibility 0s;
 }
 
 .proj-link--primary {
@@ -758,18 +694,6 @@ section:nth-child(even) {
 @media (max-width: 860px) {
   .projects-grid {
     grid-template-columns: 1fr;
-  }
-}
-
-/* no hover on touch screens / small widths: text-only card */
-@media (hover: none), (max-width: 860px) {
-  .project-shot {
-    display: none;
-  }
-
-  .project-card--featured .project-body,
-  .project-card--featured .project-footer {
-    max-width: none;
   }
 }
 
@@ -1134,6 +1058,19 @@ section:nth-child(even) {
   font-size: var(--fs-sm);
   color: var(--text-muted);
   line-height: 1.4;
+}
+
+.cert-link {
+  align-self: flex-start;
+  margin-top: 0.35rem;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.cert-link:hover {
+  color: var(--text);
 }
 
 .cert-year {
