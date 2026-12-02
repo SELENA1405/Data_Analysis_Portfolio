@@ -20,16 +20,19 @@ This site brings together my projects, experience, education and skills in one p
 | --- | --- |
 | **About** | Short intro, key facts (CGPA, languages, interests) and quick stats |
 | **Experience** | Social Media Intern at Marketing Bear: competitor and engagement analysis |
-| **Projects** | Featured project with a live demo, plus marketing analytics and this portfolio |
+| **Projects** | Data science and machine learning projects with live demos, plus marketing analytics and this portfolio |
 | **Education** | B.Sc. Computer & Data Science, and B.IT (Software Engineering) double degree |
 | **Skills** | Data analysis, statistics & ML, programming, visualization, analytical skills |
 | **Achievements** | Academic awards and certificates |
 | **Contact** | Email, LinkedIn and GitHub |
 
-### Featured project
+### Data science & machine learning projects
 
-**Teaching Evaluation Dashboard**: a Tableau dashboard rebuilt as an interactive Streamlit app, with a department heatmap, an adjustable threshold that flags instructors needing teaching support, subject-level material scores and semester trends.
-[Live dashboard](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) · [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization)
+| Project | What it does | Stack | Links |
+| --- | --- | --- | --- |
+| **Teaching Evaluation Dashboard** *(featured)* | A Tableau dashboard rebuilt as an interactive Streamlit app: department heatmap, an adjustable threshold that flags instructors needing teaching support, subject-level material scores and semester trends | Python, Pandas, Plotly, Streamlit, Tableau | [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) · [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization) |
+| **FixifAi: HVAC Fault Classifier** | Classifies air-handling-unit sensor data as fault-free, damper stuck or sensor bias; compares four models with time-block cross-validation | Python, scikit-learn, Pandas, NumPy, Plotly, Streamlit | [Demo](https://fixifai-classifier.streamlit.app) · [Code](https://github.com/SELENA1405/fixifai-classifier) |
+| **Student Screen Time & Academic Performance** | Tests whether screen time is linked to CGPA among 129 students using correlation, ANOVA, t-tests and regression | Python, Pandas, NumPy, SciPy, Plotly, Streamlit | [Demo](https://screen-time-vs-academic-performance.streamlit.app/) · [Code](https://github.com/SELENA1405/screen_time_app) |
 
 ## Built with
 
